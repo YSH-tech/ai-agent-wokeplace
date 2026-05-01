@@ -1,0 +1,50 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "/path/to/workspace",
+      "model": {
+        "primary": "deepseekProvider/deepseek-chat"
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "port": 10376,
+    "bind": "lan"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "deepseekProvider": {
+        "baseUrl": "https://api.deepseek.com/v1",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "deepseek-chat",
+            "name": "DeepSeek-V3",
+            "contextWindow": 64000,
+            "maxTokens": 8192
+          },
+          {
+            "id": "deepseek-reasoner",
+            "name": "DeepSeek-R1",
+            "reasoning": true,
+            "contextWindow": 64000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "channels": {
+    "dingtalk-connector": {
+      "enabled": true
+    },
+    "feishu": {
+      "enabled": true
+    },
+    "wecom": {
+      "enabled": true
+    }
+  }
+}

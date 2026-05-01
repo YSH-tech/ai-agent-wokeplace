@@ -1,0 +1,12 @@
+{
+  "name": "ai-agent-openclaw-workspace",
+  "version": "1.0.0",
+  "description": "基于 OpenClaw 框架的多平台 AI Agent 助手系统",
+  "scripts": {
+    "start": "openclaw gateway start",
+    "status": "openclaw status",
+    "stop": "openclaw gateway stop"
+  },
+  "private": true,
+  "license": "MIT"
+}
